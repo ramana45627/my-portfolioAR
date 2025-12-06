@@ -5,9 +5,9 @@ import About from "./components/About";
 import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
 import Skills from "./components/Skills";
+import CTA from "./components/CTA";
 import Experience from "./components/Experience";
 import Pricing from "./components/Pricing";
-import CTA from "./components/CTA";
 import Footer from './components/Footer';
 
 import "./App.css";
@@ -42,6 +42,10 @@ function App() {
       <section id="skills">
         <Skills />
       </section>
+      {/* Call to Action Section */}
+      <section id="cta">
+        <CTA />
+      </section>
 
       {/* Experience Section */}
       <section id="experience">
@@ -53,10 +57,7 @@ function App() {
         <Pricing />
       </section>
 
-      {/* Call to Action Section */}
-      <section id="cta">
-        <CTA />
-      </section>
+      
 
       {/* Footer */}
       <Footer />
