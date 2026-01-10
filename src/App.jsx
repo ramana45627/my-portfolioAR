@@ -4,6 +4,7 @@ import Hero from "./components/Hero";
 import About from "./components/About";
 import Services from "./components/Services";
 import Portfolio from "./components/Portfolio";
+import CTA from "./components/CTA";
 import Skills from "./components/Skills";
 import CTA from "./components/CTA";
 import Experience from "./components/Experience";
